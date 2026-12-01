@@ -97,6 +97,7 @@ Just to Test!
 | [0102-binary-tree-level-order-traversal](https://github.com/shaik-salma-18/leetcode-/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -106,6 +107,7 @@ Just to Test!
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -118,6 +120,7 @@ Just to Test!
 | [0102-binary-tree-level-order-traversal](https://github.com/shaik-salma-18/leetcode-/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -127,6 +130,7 @@ Just to Test!
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
