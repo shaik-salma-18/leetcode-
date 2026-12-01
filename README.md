@@ -44,6 +44,7 @@ Just to Test!
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 | [0169-majority-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0169-majority-element/) | Easy |
+| [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/shaik-salma-18/leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/shaik-salma-18/leetcode-/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
@@ -194,6 +195,7 @@ Just to Test!
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/shaik-salma-18/leetcode-/tree/main/0002-add-two-numbers/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [1486-xor-operation-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
@@ -250,6 +252,7 @@ Just to Test!
 | [0088-merge-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/shaik-salma-18/leetcode-/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/shaik-salma-18/leetcode-/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0344-reverse-string/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -260,6 +263,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
