@@ -50,6 +50,7 @@ Just to Test!
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 ## String
@@ -63,6 +64,7 @@ Just to Test!
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0344-reverse-string/) | Easy |
+| [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/shaik-salma-18/leetcode-/tree/main/0392-is-subsequence/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
@@ -119,6 +121,7 @@ Just to Test!
 | ------- | ------- |
 | [0169-majority-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0169-majority-element/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
