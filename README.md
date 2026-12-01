@@ -15,6 +15,7 @@ Just to Test!
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/shaik-salma-18/leetcode-/tree/main/0056-merge-intervals/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0066-plus-one](https://github.com/shaik-salma-18/leetcode-/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/shaik-salma-18/leetcode-/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0120-triangle](https://github.com/shaik-salma-18/leetcode-/tree/main/0120-triangle/) | Medium |
@@ -207,6 +208,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/shaik-salma-18/leetcode-/tree/main/0002-add-two-numbers/) | Medium |
+| [0066-plus-one](https://github.com/shaik-salma-18/leetcode-/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/shaik-salma-18/leetcode-/tree/main/0069-sqrtx/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
