@@ -84,6 +84,7 @@ Just to Test!
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/shaik-salma-18/leetcode-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shaik-salma-18/leetcode-/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 ## Bracket Sequences
@@ -252,6 +253,7 @@ Just to Test!
 | [0147-insertion-sort-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0147-insertion-sort-list/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0707-design-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0707-design-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Two Pointers
@@ -265,6 +267,7 @@ Just to Test!
 | [0125-valid-palindrome](https://github.com/shaik-salma-18/leetcode-/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/shaik-salma-18/leetcode-/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0344-reverse-string/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -292,6 +295,7 @@ Just to Test!
 | [0203-remove-linked-list-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
+| [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
