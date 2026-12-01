@@ -7,6 +7,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0001-two-sum/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0046-permutations](https://github.com/shaik-salma-18/leetcode-/tree/main/0046-permutations/) | Medium |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
@@ -222,6 +223,7 @@ Just to Test!
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/shaik-salma-18/leetcode-/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/shaik-salma-18/leetcode-/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
