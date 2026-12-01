@@ -163,6 +163,7 @@ Just to Test!
 | [0198-house-robber](https://github.com/shaik-salma-18/leetcode-/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0552-student-attendance-record-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0552-student-attendance-record-ii/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
