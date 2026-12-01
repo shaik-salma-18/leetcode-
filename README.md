@@ -30,6 +30,7 @@ Just to Test!
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
+| [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Hash Table
@@ -215,6 +216,7 @@ Just to Test!
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
