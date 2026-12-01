@@ -9,6 +9,7 @@ Just to Test!
 | [0001-two-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0001-two-sum/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0046-permutations](https://github.com/shaik-salma-18/leetcode-/tree/main/0046-permutations/) | Medium |
+| [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/shaik-salma-18/leetcode-/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/shaik-salma-18/leetcode-/tree/main/0075-sort-colors/) | Medium |
 | [0120-triangle](https://github.com/shaik-salma-18/leetcode-/tree/main/0120-triangle/) | Medium |
@@ -147,6 +148,7 @@ Just to Test!
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Quicksort
@@ -245,6 +247,7 @@ Just to Test!
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
