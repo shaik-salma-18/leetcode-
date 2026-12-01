@@ -46,6 +46,7 @@ Just to Test!
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [2288-apply-discount-to-prices](https://github.com/shaik-salma-18/leetcode-/tree/main/2288-apply-discount-to-prices/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
