@@ -28,6 +28,7 @@ Just to Test!
 | [0001-two-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shaik-salma-18/leetcode-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
@@ -179,6 +180,7 @@ Just to Test!
 | [0002-add-two-numbers](https://github.com/shaik-salma-18/leetcode-/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/shaik-salma-18/leetcode-/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0147-insertion-sort-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0206-reverse-linked-list/) | Easy |
 | [0707-design-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0707-design-linked-list/) | Medium |
@@ -197,6 +199,7 @@ Just to Test!
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/shaik-salma-18/leetcode-/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/shaik-salma-18/leetcode-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0707-design-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0707-design-linked-list/) | Medium |
@@ -257,4 +260,8 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/shaik-salma-18/leetcode-/tree/main/0046-permutations/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
