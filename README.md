@@ -44,6 +44,7 @@ Just to Test!
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -139,6 +140,7 @@ Just to Test!
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -343,6 +345,7 @@ Just to Test!
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -457,8 +460,10 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 <!---LeetCode Topics End-->
