@@ -95,6 +95,7 @@ Just to Test!
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0169-majority-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -143,6 +144,7 @@ Just to Test!
 | [0100-same-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/shaik-salma-18/leetcode-/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -170,6 +172,7 @@ Just to Test!
 | [0100-same-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/shaik-salma-18/leetcode-/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -243,6 +246,7 @@ Just to Test!
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 ## Greedy
@@ -254,6 +258,7 @@ Just to Test!
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/shaik-salma-18/leetcode-/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/shaik-salma-18/leetcode-/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shaik-salma-18/leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/shaik-salma-18/leetcode-/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0147-insertion-sort-list/) | Medium |
