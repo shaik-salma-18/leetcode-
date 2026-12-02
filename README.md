@@ -95,6 +95,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shaik-salma-18/leetcode-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -248,6 +249,7 @@ Just to Test!
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
+| [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -270,6 +272,7 @@ Just to Test!
 | [0392-is-subsequence](https://github.com/shaik-salma-18/leetcode-/tree/main/0392-is-subsequence/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0552-student-attendance-record-ii/) | Hard |
+| [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -469,4 +472,8 @@ Just to Test!
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
+## Probability and Statistics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
 <!---LeetCode Topics End-->
