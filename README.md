@@ -7,6 +7,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/shaik-salma-18/leetcode-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0027-remove-element/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
@@ -65,6 +66,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shaik-salma-18/leetcode-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0014-longest-common-prefix](https://github.com/shaik-salma-18/leetcode-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/shaik-salma-18/leetcode-/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0115-distinct-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/0115-distinct-subsequences/) | Hard |
@@ -421,6 +423,7 @@ Just to Test!
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/shaik-salma-18/leetcode-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0139-word-break](https://github.com/shaik-salma-18/leetcode-/tree/main/0139-word-break/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
