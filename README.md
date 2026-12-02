@@ -28,6 +28,7 @@ Just to Test!
 | [0139-word-break](https://github.com/shaik-salma-18/leetcode-/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/shaik-salma-18/leetcode-/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/shaik-salma-18/leetcode-/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/shaik-salma-18/leetcode-/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -171,6 +172,7 @@ Just to Test!
 | [0100-same-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/shaik-salma-18/leetcode-/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
@@ -200,6 +202,7 @@ Just to Test!
 | [0099-recover-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
@@ -216,6 +219,7 @@ Just to Test!
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Quicksort
@@ -364,6 +368,7 @@ Just to Test!
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
