@@ -136,6 +136,7 @@ Just to Test!
 | [0215-kth-largest-element-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -179,6 +180,7 @@ Just to Test!
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -209,6 +211,7 @@ Just to Test!
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## DP on Trees
@@ -335,6 +338,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shaik-salma-18/leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -445,4 +449,12 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/shaik-salma-18/leetcode-/tree/main/0139-word-break/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
