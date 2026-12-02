@@ -83,6 +83,7 @@ Just to Test!
 | [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/shaik-salma-18/leetcode-/tree/main/0392-is-subsequence/) | Easy |
+| [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [2288-apply-discount-to-prices](https://github.com/shaik-salma-18/leetcode-/tree/main/2288-apply-discount-to-prices/) | Medium |
@@ -236,6 +237,7 @@ Just to Test!
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
+| [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -353,6 +355,7 @@ Just to Test!
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
