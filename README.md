@@ -42,6 +42,7 @@ Just to Test!
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
@@ -63,6 +64,7 @@ Just to Test!
 | [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## String
@@ -241,6 +243,7 @@ Just to Test!
 | [0202-happy-number](https://github.com/shaik-salma-18/leetcode-/tree/main/0202-happy-number/) | Easy |
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
 | [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -279,6 +282,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
