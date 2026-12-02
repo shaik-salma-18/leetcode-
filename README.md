@@ -35,6 +35,7 @@ Just to Test!
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
+| [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -91,6 +92,7 @@ Just to Test!
 | [0232-implement-queue-using-stacks](https://github.com/shaik-salma-18/leetcode-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
+| [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -337,6 +339,7 @@ Just to Test!
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Monotonic Stack
