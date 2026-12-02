@@ -45,6 +45,7 @@ Just to Test!
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -230,6 +231,7 @@ Just to Test!
 | [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -280,6 +282,7 @@ Just to Test!
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
+| [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
