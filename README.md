@@ -12,6 +12,7 @@ Just to Test!
 | [0027-remove-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0027-remove-element/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/shaik-salma-18/leetcode-/tree/main/0035-search-insert-position/) | Easy |
+| [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/shaik-salma-18/leetcode-/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/shaik-salma-18/leetcode-/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
@@ -103,6 +104,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/shaik-salma-18/leetcode-/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/shaik-salma-18/leetcode-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0155-min-stack](https://github.com/shaik-salma-18/leetcode-/tree/main/0155-min-stack/) | Medium |
 | [0224-basic-calculator](https://github.com/shaik-salma-18/leetcode-/tree/main/0224-basic-calculator/) | Hard |
@@ -269,6 +271,7 @@ Just to Test!
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/0115-distinct-subsequences/) | Hard |
 | [0120-triangle](https://github.com/shaik-salma-18/leetcode-/tree/main/0120-triangle/) | Medium |
@@ -321,6 +324,7 @@ Just to Test!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shaik-salma-18/leetcode-/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/shaik-salma-18/leetcode-/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/shaik-salma-18/leetcode-/tree/main/0125-valid-palindrome/) | Easy |
@@ -388,6 +392,7 @@ Just to Test!
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/shaik-salma-18/leetcode-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 ## Bubble Sort
