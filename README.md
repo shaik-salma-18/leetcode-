@@ -92,6 +92,7 @@ Just to Test!
 | [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/shaik-salma-18/leetcode-/tree/main/0392-is-subsequence/) | Easy |
+| [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -115,6 +116,7 @@ Just to Test!
 | [0225-implement-stack-using-queues](https://github.com/shaik-salma-18/leetcode-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shaik-salma-18/leetcode-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
@@ -309,6 +311,7 @@ Just to Test!
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0045-jump-game-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Linked List
@@ -404,6 +407,7 @@ Just to Test!
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/shaik-salma-18/leetcode-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
