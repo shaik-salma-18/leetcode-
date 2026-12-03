@@ -13,6 +13,7 @@ Just to Test!
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/shaik-salma-18/leetcode-/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/shaik-salma-18/leetcode-/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/shaik-salma-18/leetcode-/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
@@ -272,6 +273,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/shaik-salma-18/leetcode-/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/shaik-salma-18/leetcode-/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/0115-distinct-subsequences/) | Hard |
 | [0120-triangle](https://github.com/shaik-salma-18/leetcode-/tree/main/0120-triangle/) | Medium |
@@ -300,6 +302,7 @@ Just to Test!
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0045-jump-game-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
