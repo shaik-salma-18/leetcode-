@@ -45,6 +45,7 @@ Just to Test!
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -120,6 +121,7 @@ Just to Test!
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -147,6 +149,7 @@ Just to Test!
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -293,6 +296,7 @@ Just to Test!
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0552-student-attendance-record-ii/) | Hard |
 | [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -409,6 +413,7 @@ Just to Test!
 | [0084-largest-rectangle-in-histogram](https://github.com/shaik-salma-18/leetcode-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -473,6 +478,7 @@ Just to Test!
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
