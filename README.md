@@ -65,6 +65,7 @@ Just to Test!
 | [0242-valid-anagram](https://github.com/shaik-salma-18/leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0355-design-twitter](https://github.com/shaik-salma-18/leetcode-/tree/main/0355-design-twitter/) | Medium |
 | [0383-ransom-note](https://github.com/shaik-salma-18/leetcode-/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -147,6 +148,7 @@ Just to Test!
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0355-design-twitter](https://github.com/shaik-salma-18/leetcode-/tree/main/0355-design-twitter/) | Medium |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
@@ -318,6 +320,7 @@ Just to Test!
 | [0203-remove-linked-list-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0355-design-twitter](https://github.com/shaik-salma-18/leetcode-/tree/main/0355-design-twitter/) | Medium |
 | [0707-design-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0707-design-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -352,6 +355,7 @@ Just to Test!
 | [0155-min-stack](https://github.com/shaik-salma-18/leetcode-/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/shaik-salma-18/leetcode-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shaik-salma-18/leetcode-/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0355-design-twitter](https://github.com/shaik-salma-18/leetcode-/tree/main/0355-design-twitter/) | Medium |
 | [0707-design-linked-list](https://github.com/shaik-salma-18/leetcode-/tree/main/0707-design-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
