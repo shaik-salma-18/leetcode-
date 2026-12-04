@@ -43,6 +43,7 @@ Just to Test!
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/shaik-salma-18/leetcode-/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/shaik-salma-18/leetcode-/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
@@ -456,6 +457,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/shaik-salma-18/leetcode-/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0724-find-pivot-index](https://github.com/shaik-salma-18/leetcode-/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
