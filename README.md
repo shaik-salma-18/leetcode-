@@ -100,6 +100,7 @@ Just to Test!
 | [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0551-student-attendance-record-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
