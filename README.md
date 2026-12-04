@@ -38,6 +38,7 @@ Just to Test!
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0407-trapping-rain-water-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/shaik-salma-18/leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
@@ -162,6 +163,7 @@ Just to Test!
 | [0215-kth-largest-element-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/shaik-salma-18/leetcode-/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/shaik-salma-18/leetcode-/tree/main/0355-design-twitter/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0420-strong-password-checker](https://github.com/shaik-salma-18/leetcode-/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/shaik-salma-18/leetcode-/tree/main/0506-relative-ranks/) | Easy |
@@ -212,6 +214,7 @@ Just to Test!
 | [0207-course-schedule](https://github.com/shaik-salma-18/leetcode-/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/shaik-salma-18/leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/shaik-salma-18/leetcode-/tree/main/0322-coin-change/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shaik-salma-18/leetcode-/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/shaik-salma-18/leetcode-/tree/main/0743-network-delay-time/) | Medium |
@@ -259,6 +262,7 @@ Just to Test!
 | [0054-spiral-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0200-number-of-islands](https://github.com/shaik-salma-18/leetcode-/tree/main/0200-number-of-islands/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/shaik-salma-18/leetcode-/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
