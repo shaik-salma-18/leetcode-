@@ -102,6 +102,7 @@ Just to Test!
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/shaik-salma-18/leetcode-/tree/main/2288-apply-discount-to-prices/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -412,6 +413,7 @@ Just to Test!
 | [0412-fizz-buzz](https://github.com/shaik-salma-18/leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
