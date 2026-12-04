@@ -296,6 +296,7 @@ Just to Test!
 | [0837-new-21-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0837-new-21-game/) | Medium |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
 | [1486-xor-operation-in-an-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/shaik-salma-18/leetcode-/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
