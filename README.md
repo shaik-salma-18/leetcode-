@@ -80,6 +80,7 @@ Just to Test!
 | [0451-sort-characters-by-frequency](https://github.com/shaik-salma-18/leetcode-/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/shaik-salma-18/leetcode-/tree/main/0781-rabbits-in-forest/) | Medium |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/shaik-salma-18/leetcode-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## String
@@ -107,6 +108,7 @@ Just to Test!
 | [0551-student-attendance-record-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/shaik-salma-18/leetcode-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shaik-salma-18/leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/shaik-salma-18/leetcode-/tree/main/2288-apply-discount-to-prices/) | Medium |
