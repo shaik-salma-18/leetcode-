@@ -49,6 +49,7 @@ Just to Test!
 | [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shaik-salma-18/leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
@@ -125,6 +126,7 @@ Just to Test!
 | [0682-baseball-game](https://github.com/shaik-salma-18/leetcode-/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shaik-salma-18/leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shaik-salma-18/leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,6 +425,7 @@ Just to Test!
 | [0402-remove-k-digits](https://github.com/shaik-salma-18/leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/shaik-salma-18/leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shaik-salma-18/leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
