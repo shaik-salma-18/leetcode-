@@ -48,6 +48,7 @@ Just to Test!
 | [0975-odd-even-jump](https://github.com/shaik-salma-18/leetcode-/tree/main/0975-odd-even-jump/) | Hard |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaik-salma-18/leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1307-verbal-arithmetic-puzzle](https://github.com/shaik-salma-18/leetcode-/tree/main/1307-verbal-arithmetic-puzzle/) | Hard |
+| [1480-running-sum-of-1d-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/shaik-salma-18/leetcode-/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/shaik-salma-18/leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shaik-salma-18/leetcode-/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -455,6 +456,7 @@ Just to Test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/shaik-salma-18/leetcode-/tree/main/0238-product-of-array-except-self/) | Medium |
+| [1480-running-sum-of-1d-array](https://github.com/shaik-salma-18/leetcode-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaik-salma-18/leetcode-/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
